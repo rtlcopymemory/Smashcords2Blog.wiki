@@ -1,4 +1,4 @@
-Prefix: `$`
+Default Prefix: `$`
 
 * `<>`: mandatory parameter
 * `[]`: optional parameter
