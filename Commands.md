@@ -2,5 +2,7 @@ Prefix: `$`
 
 | Commands | Aliases | Description |
 |-|-|-|
-| publish | finish, submit | [Admins only] Create the post page |
-| setcontent | content | [Admins only] Sets the content of the page currently being built |
+| ping | up | Answers with a message (use to check if the bot is running) |
+| commands | listcommands | Gives an URL to this page |
+| setcontent | content | [Mods only] Sets the content of the page currently being built |
+| publish | finish, submit | [Mods only] Create the post page |
