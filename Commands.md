@@ -19,11 +19,11 @@ Prefix: `$`
 ### Blog commands
 | Commands | Aliases | Description |
 |-|-|-|
-| `newpost` | new | [Mods only] Initializes a new empty post |
 | `createcategory <CategoryName>` | newcategory, newcat, addcat, addcategory | [Mods only] Creates a new category |
-| `listcategories` | listcat, lc, categories | [Mods only] |
-| `removecategory <CategoryName>` | deletecategory, rmcat, yeetcat | [Mods only] |
-| `settitle <Title>` | title | [Mods only] |
+| `listcategories` | listcat, lc, categories | [Mods only] lists all the server's categories |
+| `removecategory <CategoryName>` | deletecategory, rmcat, yeetcat | [Mods only] Removes the category |
+| `newpost` | new | [Mods only] Initializes a new empty post |
+| `settitle <Title>` | title | [Mods only] Sets the current post's title |
 | `setcontent <MessageID> [...MessageIDs]` | content | [Mods only] Sets the content of the page currently being built |
 | `preview` | sendpreview | [Mods only] Creates and sends the .md file that would be used to create the blog post |
 | `publish` | finish, submit | [Mods only] Create the post page |
