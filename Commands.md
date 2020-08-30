@@ -13,6 +13,8 @@ Prefix: `$`
 | Commands | Aliases | Description |
 |-|-|-|
 | `allow <RoleID> [...RoleID]` | add, addmod | [Server owner only] Adds the role or the roles to the list of mods for this server |
+| `mods` | showmods, listmods | Lists all the mods for this current server |
+| `revoke <RoleID> [...RoleID]` | removemod, rmmod | [Server owner only] Removes the role or the roles to the list of mods for this server |
 
 ### Blog commands
 | Commands | Aliases | Description |
