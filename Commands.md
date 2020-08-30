@@ -25,6 +25,6 @@ Default Prefix: `$`
 | `newpost` | new | [Mods only] Initializes a new empty post |
 | `settitle <Title>` | title | [Mods only] Sets the current post's title |
 | `setcontent <MessageID> [...MessageIDs]` | content | [Mods only] Sets the content of the page currently being built |
-| `preview` | sendpreview | [Mods only] Creates and sends the .md file that would be used to create the blog post |
-| `publish` | finish, submit | [Mods only] Create the post page |
+| `preview <category>` | sendpreview | [Mods only] Creates and sends the .md file that would be used to create the blog post |
+| `publish <category>` | finish, submit | [Mods only] Create the post page |
 | `build` | rebuild | [Bot owner only] re-builds all the .md files for all servers |
